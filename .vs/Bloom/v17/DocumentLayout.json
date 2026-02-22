@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\Bloom\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|Bloom||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|C:\\Users\\Administrator\\source\\repos\\Bloom\\calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|solutionrelative:calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|C:\\Users\\Administrator\\source\\repos\\Bloom\\calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|solutionrelative:calendarform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|C:\\Users\\Administrator\\source\\repos\\Bloom\\calendarform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|solutionrelative:calendarform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|C:\\Users\\Administrator\\source\\repos\\Bloom\\calendarform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|solutionrelative:calendarform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31948BEC-081F-49FE-932F-BBA56D67F5D4}|Bloom.csproj|c:\\users\\administrator\\source\\repos\\bloom\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|cc4014f5-b18d-439c-9352-f99d984cca85"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bloom",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Bloom\\Bloom.csproj",
+              "RelativeDocumentMoniker": "Bloom.csproj",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Bloom\\Bloom.csproj",
+              "RelativeToolTip": "Bloom.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-12-07T20:17:27.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CalendarForm.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.cs",
+              "RelativeDocumentMoniker": "CalendarForm.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.cs",
+              "RelativeToolTip": "CalendarForm.cs",
+              "ViewState": "AgIAAOgCAAAAAAAAAAAAwPsCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T19:09:53.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CalendarForm.resx",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.resx",
+              "RelativeDocumentMoniker": "CalendarForm.resx",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.resx",
+              "RelativeToolTip": "CalendarForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-07T19:00:17.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CalendarForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.Designer.cs",
+              "RelativeDocumentMoniker": "CalendarForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.Designer.cs",
+              "RelativeToolTip": "CalendarForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T18:59:58.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CalendarForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.cs",
+              "RelativeDocumentMoniker": "CalendarForm.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\Bloom\\CalendarForm.cs [Design]",
+              "RelativeToolTip": "CalendarForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T18:59:02.234Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
